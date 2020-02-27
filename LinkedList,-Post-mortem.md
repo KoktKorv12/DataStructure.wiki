@@ -1,7 +1,7 @@
 Carl Berglund
 2020-02-27
 
-## Skrivarkö, Datastruktur Post-mortem 
+# Skrivarkö, Datastruktur Post-mortem 
 ## Inledning
 Arbetets mål var att skapa en skrivarkö som ska kunna lägga till och ta bort data i början och i slutet av länkade listan.
 Syftet med skrivarkön var att skapa en kö som innehåller data och en funktion så att man kan lägga till och ta bort data, koden kan till exempel eventuellt funka till skrivare.
